@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Ayush Kumar Jaiswal, MBA Candidate in Aviation Management">
+<style>[hidden]{display:none!important}img{max-width:100%}</style>
+<title>Ayush Jaiswal portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of an MBA candidate in Aviation Management. Includes a profile, core competencies, three illustrative case studies on airline routes, airport revenue and sustainable aviation fuel, an education timeline, a resume download and a contact form.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<style>
+/* layout: asymmetric hero, alternating white/cloud bands, 3-up cards collapsing to one */
+:root{color-scheme:light;--bg:#fff;--alt:#F8FAFC;--ink:#0F172A;--sub:#475569;--sky:#0284C7;--sky-d:#0369A1;--amber:#D97706;--amber-d:#B45309;--line:#E2E8F0;--grid:rgba(2,132,199,.07);--shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -12px rgba(15,23,42,.12);--hd:'Plus Jakarta Sans',Inter,system-ui,sans-serif;--tx:Inter,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--tx)}
+h1,h2,h3,h4{font-family:var(--hd);line-height:1.2;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h2{font-size:clamp(1.6rem,3.2vw,2.15rem);font-weight:700}
+h3{font-size:1.15rem}
+h4{font-size:.95rem;margin-top:20px}
+p{margin:0}
+a{color:var(--sky-d)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{max-width:1140px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px)) max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(56px,8vw,104px);scroll-margin-top:64px}
+.alt{background:var(--alt);border-block:1px solid var(--line)}
+.intro{color:var(--sub);max-width:62ch;margin-top:12px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:25}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}
+.brand{font:800 1.05rem var(--hd);color:var(--ink);text-decoration:none}
+.brand span{color:var(--amber)}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav a{display:block;color:var(--sub);text-decoration:none;font-weight:500;font-size:.93rem;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--ink)}
+nav a[aria-current]{color:var(--ink);border-color:var(--amber)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:44px;height:40px;cursor:pointer;color:var(--ink)}
+.hero{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:44px 44px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:5px 14px;font-size:.83rem;font-weight:500;color:var(--sub)}
+.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amber);flex:none}
+h1{font-size:clamp(2.3rem,5.6vw,3.9rem);font-weight:800;margin-top:22px}
+.role{font:600 clamp(1.1rem,2.2vw,1.4rem) var(--hd);color:var(--sky-d);margin-top:10px}
+.lede{color:var(--sub);font-size:1.08rem;max-width:54ch;margin-top:18px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:8px;font:600 .95rem var(--tx);text-decoration:none;cursor:pointer;border:1.5px solid var(--sky-d);transition:background .15s}
+.solid{background:var(--sky-d);color:#fff}.solid:hover{background:#075985}
+.ghost{background:var(--bg);color:var(--sky-d)}.ghost:hover{background:#F0F9FF}
+.note{font-size:.85rem;color:var(--sub);margin-top:10px;min-height:1.4em}
+.portrait{position:relative;width:min(100%,360px);margin:0 auto;aspect-ratio:4/5}
+.frame{position:absolute;inset:0;border-radius:24px;border:1px solid #C8922F;background:#0F172A;box-shadow:0 36px 60px -28px rgba(15,23,42,.55);overflow:hidden;display:grid;place-items:center}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame svg{position:absolute;inset:0;width:100%;height:100%}
+.float{position:absolute;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:10px 14px;font:700 .86rem var(--hd);line-height:1.35}
+.float small{display:block;font:500 .72rem var(--tx);color:var(--sub)}
+.f1{top:30px;left:-34px}.f2{top:34%;right:-30px}.f3{bottom:84px;left:-30px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:48px}
+.prose p+p{margin-top:14px}.prose{color:var(--sub)}.prose strong{color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:44px 0 0;background:var(--bg);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.facts div{padding:18px 22px;border-left:1px solid var(--line)}.facts div:first-child{border:0}
+dt{font-size:.8rem;color:var(--sub)}dd{margin:2px 0 0;font:700 .98rem var(--hd)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:var(--shadow);min-width:0}
+.icon{width:40px;height:40px;color:var(--sky);margin-bottom:18px}
+.skills{list-style:none;margin:16px 0 0;padding:0}
+.skills li{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:.95rem}
+.dot{width:9px;height:9px;flex:none;border:1.5px solid var(--sky);transform:rotate(45deg)}.on .dot{background:var(--sky)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:.85rem;color:var(--sub)}
+.legend span{display:inline-flex;gap:10px;align-items:center}
+.case{display:flex;flex-direction:column;transition:transform .18s,border-color .18s}
+.case:hover{transform:translateY(-3px);border-color:#BAE6FD}
+.tag{align-self:flex-start;font-size:.75rem;font-weight:600;color:var(--amber-d);border:1px solid #FDE68A;background:#FFFBEB;border-radius:6px;padding:2px 9px;margin-bottom:14px}
+.case dl{margin:8px 0 0}.case dt{margin-top:14px;font-weight:600}.case dd{font:400 .92rem/1.6 var(--tx)}
+.outcome{margin-top:auto;padding-top:20px}
+.outcome span{display:block;font-size:.8rem;color:var(--sub)}
+.outcome strong{display:block;font:800 1.3rem/1.3 var(--hd);color:var(--amber-d);margin:4px 0 18px;font-variant-numeric:tabular-nums}
+.case .btn{width:100%}
+dialog{width:min(680px,calc(100vw - 24px));max-height:88vh;border:1px solid var(--line);border-radius:16px;padding:0;color:var(--ink);background:var(--bg);box-shadow:0 30px 70px -20px rgba(15,23,42,.4)}
+dialog::backdrop{background:rgba(15,23,42,.55)}
+.brief{padding:28px clamp(18px,4vw,36px) 34px}
+.brief .close{float:right;min-height:38px;padding:0 14px;margin:0 0 8px 12px}
+.brief p,.brief li{color:var(--sub);font-size:.95rem}.brief ul{padding-left:20px;margin:8px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin-top:10px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}
+td:not(:first-child),th:not(:first-child){text-align:right}
+.sim{background:var(--alt);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:12px}
+.sim label{display:flex;justify-content:space-between;gap:12px;font-size:.88rem;margin-top:8px}
+input[type=range]{width:100%;accent-color:var(--sky-d)}
+.result{font:700 1.05rem var(--hd);margin-top:10px}
+.time{list-style:none;margin:40px 0 0;padding:0;max-width:820px}
+.time li{position:relative;padding:0 0 34px 34px;border-left:1.5px solid var(--line);margin-left:7px}
+.time li:last-child{border-color:transparent;padding-bottom:0}
+.time li::before{content:"";position:absolute;left:-8px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2.5px solid var(--sky)}
+.time li.now::before{border-color:var(--amber);background:var(--amber)}
+.when{font-size:.82rem;font-weight:600;color:var(--sub)}
+.time p{color:var(--sub);font-size:.95rem}
+.certs{margin-top:56px}
+.certs .card{padding:20px}.certs p{color:var(--sub);font-size:.9rem;margin-top:6px}
+.status{display:inline-block;font-size:.75rem;font-weight:600;margin-bottom:10px;color:var(--sub);border:1px dashed #94A3B8;border-radius:6px;padding:1px 9px}
+.status.held{border:1px solid var(--sky);color:var(--sky-d)}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px;margin-top:8px;align-items:start}
+.direct{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.addr{margin-top:14px;color:var(--sub);font-size:.92rem;overflow-wrap:anywhere;user-select:all}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+form label{display:block;font-size:.85rem;font-weight:600}
+.full{grid-column:1/-1}
+input:not([type=range]),textarea{display:block;width:100%;margin-top:6px;padding:11px 13px;border:1px solid #CBD5E1;border-radius:8px;font:400 16px var(--tx);color:var(--ink);background:var(--bg)}
+textarea{min-height:130px;resize:vertical}
+footer{background:var(--ink);color:#CBD5E1;padding-block:36px;font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer a{color:#7DD3FC}
+@media(max-width:900px){.hero .wrap,.split,.contact{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}.portrait{width:min(78%,340px)}.f1,.f3{left:-12px}.f2{right:-12px}}
+@media(max-width:760px){
+ .burger{display:block}
+ .float{font-size:.72rem;padding:6px 10px}.float small{display:none}
+ nav{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+ nav.open{display:block}
+ nav ul{flex-direction:column;gap:0;padding:8px 20px 14px}
+ nav a{padding:12px 0}
+ .facts{grid-template-columns:minmax(0,1fr)}.facts div{border-left:0;border-top:1px solid var(--line)}
+ form{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap bar">
+<a class="brand" href="#top">Ayush Jaiswal<span>.</span></a>
+<button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
+<nav id="menu"><ul><li><a href="#about">About</a></li><li><a href="#competencies">Competencies</a></li><li><a href="#cases">Case Studies</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<div>
+<div class="badge">Open to Aviation Management Roles &amp; Internships</div>
+<h1>Ayush Kumar Jaiswal</h1>
+<p class="role">MBA Candidate in Aviation Management</p>
+<p class="lede">A computer science graduate and former software development intern, bringing data and technology skills to airline and airport business decisions.</p>
+<div class="ctas"><a class="btn solid" href="#cases">View Case Studies</a><button class="btn ghost" id="resume" type="button">Download Resume</button></div>
+<p class="note" id="resumeNote" role="status"></p>
+</div>
+<div class="portrait">
+<div class="frame" id="frame">
+<svg viewBox="0 0 360 450" role="img" aria-label="Illustration of an aircraft wing at dusk seen through a cabin window">
+<defs>
+<linearGradient id="cab" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B2A4A"/><stop offset="1" stop-color="#0A1122"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#08152F"/><stop offset=".38" stop-color="#17467E"/><stop offset=".58" stop-color="#6D8FB8"/><stop offset=".68" stop-color="#F6C27A"/><stop offset=".74" stop-color="#D98A4A"/><stop offset="1" stop-color="#2A3355"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7DFA5"/><stop offset=".5" stop-color="#C8922F"/><stop offset="1" stop-color="#F1D38E"/></linearGradient>
+<linearGradient id="wing" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#C9D5E6"/><stop offset=".45" stop-color="#6F809E"/><stop offset="1" stop-color="#222E4A"/></linearGradient>
+<radialGradient id="sun"><stop offset="0" stop-color="#FFF4D6"/><stop offset=".2" stop-color="#FFD58A" stop-opacity=".85"/><stop offset="1" stop-color="#FFB45C" stop-opacity="0"/></radialGradient>
+<clipPath id="win"><rect x="54" y="42" width="252" height="316" rx="118"/></clipPath>
+</defs>
+<rect width="360" height="450" fill="url(#cab)"/>
+<rect x="38" y="26" width="284" height="348" rx="134" fill="#0E1830" stroke="#33436A"/>
+<rect x="48" y="36" width="264" height="328" rx="124" fill="none" stroke="url(#gold)" stroke-width="2"/>
+<g clip-path="url(#win)">
+<rect x="54" y="42" width="252" height="316" fill="url(#sky)"/>
+<g fill="#fff" opacity=".8"><circle cx="112" cy="92" r="1.1"/><circle cx="164" cy="66" r=".8"/><circle cx="238" cy="102" r="1"/><circle cx="208" cy="58" r=".7"/><circle cx="90" cy="134" r=".7"/></g>
+<circle cx="112" cy="254" r="70" fill="url(#sun)"/>
+<g fill="#F3C9A0" opacity=".55"><ellipse cx="86" cy="274" rx="84" ry="8"/><ellipse cx="256" cy="266" rx="96" ry="7"/></g>
+<g fill="#8C6F7E" opacity=".75"><ellipse cx="190" cy="294" rx="120" ry="14"/><ellipse cx="70" cy="312" rx="96" ry="18"/></g>
+<g fill="#323C62"><ellipse cx="130" cy="350" rx="130" ry="30"/><ellipse cx="290" cy="336" rx="100" ry="28"/></g>
+<path d="M330 262L118 232L96 236L104 243L330 352Z" fill="url(#wing)"/>
+<path d="M330 262L118 232L96 236" fill="none" stroke="#FFF1CF" stroke-width="1.4"/>
+<path d="M122 244L330 318M176 250L170 268M236 260L227 297" fill="none" stroke="#1B2745" stroke-width="1" opacity=".55"/>
+<path d="M96 236L78 190Q76 184 83 186L92 190L120 233Z" fill="#14264A"/>
+<path d="M78 190Q76 184 83 186L92 190L120 233" fill="none" stroke="url(#gold)" stroke-width="2"/>
+<path d="M208 292Q222 318 262 330L268 312L232 291Z" fill="#1C2844"/>
+<path d="M92 120Q110 70 170 54" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".12"/>
+</g>
+<rect x="54" y="42" width="252" height="316" rx="118" fill="none" stroke="#05080F" stroke-width="4"/>
+<path d="M32 392h296" stroke="url(#gold)" stroke-width="1"/>
+<g text-anchor="middle" style="font-family:'Plus Jakarta Sans',Inter,sans-serif"><text x="180" y="417" font-size="17" font-weight="700" letter-spacing="3" fill="#F8FAFC">AYUSH JAISWAL</text><text x="180" y="436" font-size="9.5" font-weight="600" letter-spacing="2.4" fill="#E9C77B">MBA AVIATION · CLASS OF 2028</text></g>
+</svg>
+</div>
+<div class="float f1">Airline Operations<small>Focus area</small></div>
+<div class="float f2">Revenue Strategy<small>Focus area</small></div>
+<div class="float f3">Business Analytics<small>Second specialisation</small></div>
+</div>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap">
+<div class="split">
+<h2>About and executive summary</h2>
+<div class="prose">
+<p>I studied <strong>computer science and engineering</strong> and interned as a software developer, working on web interfaces and APIs. I am now pursuing an <strong>MBA in Aviation, alongside Business Analytics</strong>.</p>
+<p>My interest is in the questions where numbers decide strategy. In <strong>airline economics</strong>, which routes cover their cost. In <strong>airport infrastructure</strong>, how terminals earn beyond aeronautical charges. In <strong>Sustainable Aviation Fuel (SAF)</strong>, what blending targets will cost carriers and how to prepare.</p>
+<p>I am working toward a managerial role that joins business strategy, operations and analytics.</p>
+</div></div>
+<dl class="facts">
+<div><dt>Location</dt><dd>Dehradun, India</dd></div>
+<div><dt>Availability</dt><dd>Internships, summer 2027</dd></div>
+<div><dt>Focus areas</dt><dd>Airline strategy, airport business, SAF</dd></div>
+</dl>
+</div></section>
+
+<section id="competencies"><div class="wrap">
+<h2>Core competencies</h2>
+<div class="legend"><span class="on"><i class="dot"></i>Used in work or projects</span><span><i class="dot"></i>Developing through the MBA</span></div>
+<div class="grid3">
+<article class="card"><svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="20" cy="20" r="16"/><ellipse cx="20" cy="20" rx="7" ry="16"/><path d="M4 20h32"/></svg><h3>Aviation Domain</h3><ul class="skills"><li><i class="dot"></i>Fleet planning</li><li><i class="dot"></i>Airport operations</li><li><i class="dot"></i>DGCA, ICAO and IATA compliance</li><li><i class="dot"></i>Air cargo</li></ul></article>
+<article class="card"><svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 35h30M5 35V5M9 28l8-9 6 5 11-14M28 10h6v6"/></svg><h3>Business &amp; Strategy</h3><ul class="skills"><li><i class="dot"></i>Revenue management</li><li><i class="dot"></i>P&amp;L modelling</li><li><i class="dot"></i>Route feasibility</li><li><i class="dot"></i>Customer experience strategy</li></ul></article>
+<article class="card"><svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="6" width="30" height="28" rx="3"/><path d="M5 15h30M15 15v19M5 24h30"/></svg><h3>Analytical Tools</h3><ul class="skills"><li class="on"><i class="dot"></i>SQL (MySQL)</li><li class="on"><i class="dot"></i>Python</li><li><i class="dot"></i>Advanced Excel</li><li><i class="dot"></i>Power BI</li><li><i class="dot"></i>Tableau</li></ul></article>
+</div>
+</div></section>
+
+<section id="cases" class="alt"><div class="wrap">
+<h2>Case studies</h2>
+<p class="intro">Three strategy questions worked through as desk models. The inputs are my stated assumptions and the carriers and airports are hypothetical, so the figures show method and are not measured results.</p>
+<div class="grid3">
+<article class="card case"><span class="tag">Illustrative model</span><h3>LCC route expansion feasibility</h3><dl><dt>Problem</dt><dd>Should a low-cost carrier add a daily 900 km link between two Tier-2 cities?</dd><dt>Methodology</dt><dd>Sector P&amp;L from cost per seat-km, yield per passenger and load factor sensitivity.</dd></dl><div class="outcome"><span>Key modelled outcome</span><strong>Breaks even at a 76% load factor</strong><button class="btn ghost" data-open="b1">Read Full Brief</button></div></article>
+<article class="card case"><span class="tag">Illustrative model</span><h3>Airport non-aeronautical revenue</h3><dl><dt>Problem</dt><dd>A 5 million passenger airport earns ₹160 per passenger outside aeronautical charges.</dd><dt>Methodology</dt><dd>Revenue tree by stream, with a spend uplift per passenger for each lever.</dd></dl><div class="outcome"><span>Key modelled outcome</span><strong>+25% revenue, about ₹20 crore a year</strong><button class="btn ghost" data-open="b2">Read Full Brief</button></div></article>
+<article class="card case"><span class="tag">Illustrative model</span><h3>SAF adoption roadmap</h3><dl><dt>Problem</dt><dd>How should a carrier prepare for India's SAF blending targets on international flights?</dd><dt>Methodology</dt><dd>Phased volume, cost premium and lifecycle CO₂ model for 2027 to 2030.</dd></dl><div class="outcome"><span>Key modelled outcome</span><strong>₹50 crore extra fuel cost a year by 2030</strong><button class="btn ghost" data-open="b3">Read Full Brief</button></div></article>
+</div>
+</div></section>
+
+<dialog id="b1" aria-labelledby="t1"><div class="brief"><button class="btn ghost close">Close</button><h3 id="t1">LCC route expansion feasibility</h3><p>Hypothetical route. All inputs are assumptions.</p>
+<h4>Assumptions</h4><ul><li>A320neo with 186 seats, 900 km sector</li><li>Cost of ₹4.80 per available seat-km, so ₹8.04 lakh per sector</li><li>Net fare ₹5,200 plus ₹500 ancillary per passenger</li></ul>
+<h4>Test the assumptions</h4><div class="sim"><label for="lf">Load factor <b id="lfv"></b></label><input type="range" id="lf" min="60" max="95" value="85"><label for="fare">Revenue per passenger <b id="farev"></b></label><input type="range" id="fare" min="4500" max="7000" step="100" value="5700"><p class="result" id="res" aria-live="polite"></p></div>
+<h4>Recommendation</h4><p>Proceed to demand validation if the forecast load factor holds above 80%, which leaves a buffer over breakeven for fuel and fare swings.</p>
+<h4>Before a real decision</h4><p>Origin-destination traffic data, competitor fares, slot and runway limits, and fuel price sensitivity.</p></div></dialog>
+
+<dialog id="b2" aria-labelledby="t2"><div class="brief"><button class="btn ghost close">Close</button><h3 id="t2">Airport non-aeronautical revenue</h3><p>Hypothetical airport with 5 million passengers a year. All inputs are assumptions.</p>
+<div class="scroll"><table><tr><th>Lever</th><th>Uplift per passenger</th><th>Per year</th></tr><tr><td>Food and beverage mix and dwell-time zoning</td><td>₹14</td><td>₹7 crore</td></tr><tr><td>Retail layout and local brands</td><td>₹12</td><td>₹6 crore</td></tr><tr><td>Advertising and lounge</td><td>₹8</td><td>₹4 crore</td></tr><tr><td>Parking and ground transport</td><td>₹6</td><td>₹3 crore</td></tr><tr><th>Total</th><th>₹40</th><th>₹20 crore</th></tr></table></div>
+<h4>Sequencing</h4><p>Start with concession mix and advertising, which need little construction. Move to layout changes once passenger flow data supports them.</p>
+<h4>Before a real decision</h4><p>Concession contract terms, revenue share versus gross sales, dwell-time surveys and capital cost. The figures are gross revenue, not profit.</p></div></dialog>
+
+<dialog id="b3" aria-labelledby="t3"><div class="brief"><button class="btn ghost close">Close</button><h3 id="t3">SAF adoption roadmap</h3><p>India has committed to CORSIA SAF blending targets for international flights of 1% in 2027, 2% in 2028 and 5% in 2030. The carrier, its fuel use and the prices below are assumptions.</p>
+<h4>Assumptions</h4><ul><li>100,000 tonnes of international jet fuel a year, held flat</li><li>SAF costs ₹1 lakh per tonne more than conventional fuel</li><li>80% lifecycle CO₂ saving, 3.16 t CO₂ per tonne of jet fuel</li></ul>
+<div class="scroll"><table><tr><th>Year</th><th>Blend</th><th>SAF tonnes</th><th>Extra cost</th><th>CO₂ avoided</th></tr><tr><td>2027</td><td>1%</td><td>1,000</td><td>₹10 cr</td><td>2,528 t</td></tr><tr><td>2028</td><td>2%</td><td>2,000</td><td>₹20 cr</td><td>5,056 t</td></tr><tr><td>2030</td><td>5%</td><td>5,000</td><td>₹50 cr</td><td>12,640 t</td></tr></table></div>
+<h4>Roadmap</h4><ul><li>2027: supply agreement, sustainability certification and emissions reporting</li><li>2028: multi-year offtake contracts with more than one producer</li><li>2030: scale blending and test a green fare option for corporate customers</li></ul></div></dialog>
+
+<section id="education"><div class="wrap">
+<h2>Education and experience</h2>
+<ol class="time">
+<li class="now"><div class="when">2026 to 2028, in progress</div><h3>MBA in Aviation Management</h3><p>Graphic Era Deemed to be University, Dehradun. Aviation major with Business Analytics.</p></li>
+<li><div class="when">Nov 2023 to Apr 2024</div><h3>Software Developer Intern</h3><p>Treleva Technologies. Built React interfaces, integrated APIs and reduced load times by fixing rendering bottlenecks.</p></li>
+<li><div class="when">2021 to 2025</div><h3>B.Tech, Computer Science and Engineering</h3><p>Babu Banarasi Das University, Lucknow.</p></li>
+</ol>
+<div class="certs"><h3>Certifications</h3><div class="grid3" style="margin-top:18px">
+<article class="card"><span class="status held">Completed</span><h3>AWS certificate</h3><p>Cloud computing and data structures, IKIGAI School of AI.</p></article>
+<article class="card"><span class="status">Planned</span><h3>IATA training</h3><p>Airline and airport fundamentals.</p></article>
+<article class="card"><span class="status">Planned</span><h3>Six Sigma and SMS</h3><p>Process improvement and aviation Safety Management Systems.</p></article>
+</div></div>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap contact">
+<div><h2>Let's talk</h2><p class="intro">I welcome conversations about internships, live projects and aviation management roles.</p>
+<div class="direct"><a class="btn solid" href="mailto:ayushjaiswal0802@gmail.com">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/ayush-jaiswal-647a51428/" target="_blank" rel="noopener">LinkedIn</a><button class="btn ghost" type="button" id="copyMail">Copy email</button></div>
+<p class="addr">ayushjaiswal0802@gmail.com</p></div>
+<div class="card">
+<form id="form">
+<label for="name">Name<input id="name" name="name" autocomplete="name" required></label>
+<label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+<label class="full" for="org">Organization<input id="org" name="organization" autocomplete="organization"></label>
+<label class="full" for="msg">Message<textarea id="msg" name="message" required></textarea></label>
+<div class="full"><button class="btn solid" type="submit">Send message</button><p class="note" id="formNote" role="status"></p>
+<div class="direct" id="fallback" hidden style="margin-top:8px"><a class="btn solid" id="openMail">Open email app</a><button class="btn ghost" type="button" id="copyMsg">Copy message</button></div></div>
+</form>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Ayush Kumar Jaiswal</span><span>MBA Candidate, Aviation Management · <a href="#top">Back to top</a></span></div></footer>
+
+<script>
+(()=>{
+/* Paste a free key from web3forms.com here so the hosted site delivers messages to your inbox. */
+const FORM_KEY="";
+const EMAIL="ayushjaiswal0802@gmail.com", PDF="JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL2F5dXNoLWphaXN3YWwtNjQ3YTUxNDI4LykKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyAxODcuNjUwNSA3NDkuNDg5OCAzNjAuODI2IDc2MC44ODk4IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iago1IDAgb2JqCjw8Ci9Bbm5vdHMgWyA0IDAgUiBdIC9Db250ZW50cyA5IDAgUiAvTWVkaWFCb3ggWyAwIDAgNTk1LjI3NTYgODQxLjg4OTggXSAvUGFyZW50IDggMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIAogIC9UcmFucyA8PAoKPj4gL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA4IDAgUiAvVHlwZSAvQ2F0YWxvZwo+PgplbmRvYmoKNyAwIG9iago8PAovQXV0aG9yIChBeXVzaCBLdW1hciBKYWlzd2FsKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYxMjEzMTgzNTU5KzA1JzAwJykgL0NyZWF0b3IgKFwodW5zcGVjaWZpZWRcKSkgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYxMjEzMTgzNTU5KzA1JzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKFwodW5zcGVjaWZpZWRcKSkgL1RpdGxlIChBeXVzaCBLdW1hciBKYWlzd2FsIC0gUmVzdW1lKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjggMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA1IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOSAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAxNzQ0Cj4+CnN0cmVhbQpHYiEjXDk1aWlLJkFKJENiYl1oZy4jSzs5QENNVEdOZnRyXkxMWSZHKmRqWlhaLT5aXFszWGs4SmMsOnBFaCJOczgpNicwT0diW3JqPzEwUGsyVDhyPUM/XGNzLyN0ODBTLHU0KWYsYkIia14hQjY/M1JyViI6XXU1SE9KcyNfSlokbWdvOFYoN2ZAYWUrMz9gYHMncDE9U0JOOGUrVlY1bmorZmdfWl08ciM7LjgqKjFdKEk9UEM4YFMqbCQjOSE3KUY8PWYxREtaWkI+KyRhaUthZmpGY0ZtJlQrZj1wb0I+a15wMWxlSTVHSVUlRVpYMV9qSzZQcEUkZD5USVZhcmpxZlUqc1luNW88YTZKUDxuXUhVbFRuTDZcUENWMWFxbUkldEApQipZUTRcajdSaklJVi0rQkxNTj41MHRTb1cxLEEqPG83cnM9O0hTUEIkKExrTEg6SDU6PiU0MlBqK04pUFRBOlklTmtCYXFKSlBcZ05FQUlgR2NALlwuVSdmUWlSZkItdHVEcW5YZV1XZ09cZ0VrcyMlQjRoRE8mP0svW0xcU1gyaFQxbEZgVUBXQjo0NGVTR2giYnBAWi9NY28icDxgaXFJJyNEU2hrPyVtLlsnQmY3Vz0lTFhoayVFIU5pOSJKLSw+ajpLKTVtLl1uRWplIWZbMU8rbUYsQDZWIjYzMid1T2VpPVYlQjNyPDljRCtpbEFjLiclK2dtPFo2ZzhzJDNjVkQ9b3MuKzs6SE5vQC9MTVc5I3VtcSxuTDlMUy4vKlluRU4yN2R0QzhdNkUpWmY5Kmw9bkFJK1pEYFhBNS02YmIrXWNvcjd0ODB0OTg8PEBgVSUsc2wvNjVjM1NwciombiQ/SGtpYDdtPjErKzRyZF4oJEl1KU03O29VLEgzX1NsS0pcOSprdFk1WlU9KSFaXUFpYmRRNyZoVl9PamhFblg/bl5nWCo2cyNgQiVLazJbKHBeXFFfZkQ0TDMnU1ZnKFc0VUVXbW4rU087ZmZhIzt0ZCJlWXU8UzYuaT1AVmgxLWBSX2kvPDMoPkdRIjMiXS9uPE1CWSQ7JmRmR1o0alZmPHQvWypVPyFIP0EkUTFoRDw5SVI6KlRdaSdoLz8vQjtRdSk1PGQ/XEw1JzZSOSknZk4hTFVWKiMmLSFZT2E2V2VMYWgiQWE/XWNcOy9KcixfV3Q/bSspa2ZcJmpgQFNpVF8ySDQiOl9jI109P1M/PWl0QEZqaUNWWjRqKyE6RCFLYEZCIT48LExRRjFQSl9JNihcbnNbZCErQ0QxUiQ5az82X11sRDs2Q2ooVT9hKjQ3OSoybT8kQjZebCspZ2tPb0xvLjhgSW9DNWtMOy9GNDltMyxMUzBaUSRPYnRRLHVeOCoxOSpcUjdsRi9dRCImPTBgMFxaTzZScEFQM10tPDIqQEdCPjxPbl4kUEVXNGUxU1Q0RmE3Xko7bGsjVDY8dVVeSE8vJVx0WHNSYXRwbVwjNVkwOSVNJE9iKTtFPUE4M1hqPjNfSCtrWWwuVU5ZO1tHT19pUW1jZz8zYy4mSkQ8XjteUWFaRTA/MVF1ZipFQT0yNEcvWFFVRy5SaEU9YVsiNVRzITphZURnJycnOCNOXWAuI0heV1xZZjZZKkc+VGNiTzhUQV1xdE8jbUpKPjVRcFxnQ2E6b0dba09YJVRubEc6JEc0PTdFanAkQV41TGBbOXFSQlo3UDFLNWM9cVVGKG1MMEg+LlsjRWA0TTpvbEI8Nz9bZ1ZeT2QhOklaJFsnMzhcVSlLZFcyV21KPWdXOzcoWVVoZUdXaS8iLGV0KV5SbWAiVS8xcCk8Pyk7b11KUmA8MkVfL2hgLyc4W1Q/WF5oWSpgTStESThYY0FpRFxrP09SZTIjLF0+UydOb0NMT0ZFSiVvdWFgaFA6ZkJfaD1yZEJCdUxYLTF1TiR1ITBcRks1UGJkblVbcSJmQV1AKS08SjxoMCp1bzg7WmY6VnBwQlItb24mcEQhNVFkWS1NT0o3NnI2QCtZN15eY1dcLVJsdTpsT1lxdG81dGJlPWNjNVtbMXVPTzBCXGw5SU8oaDc5ND5idVwuS2RRJkBZZkJ1PT8qTDMsUFZDRGtqLkRgVmouQi9PTjlTOG0mbGZaZj5vRnBrMmZHLzhnLGFJODMzWW80YjMiKFUzYkRFOikzMEs9UloiK0A1T1EmZDdMXlkkY1dgYSpeX1tsVVdfbGxab3MpJ3FAKGQ7Izdca0tDQjJlcTlpMz1NZCpqKVJYSUpAYmIzR1woO1MrMTUzIkU+STZzbFw7MFxZPlRwXUE7S2glLScrISd1Yk0vY34+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgMTAKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MjQgMDAwMDAgbiAKMDAwMDAwMDc0NSAwMDAwMCBuIAowMDAwMDAwODEzIDAwMDAwIG4gCjAwMDAwMDExMTQgMDAwMDAgbiAKMDAwMDAwMTE3MyAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzw3MTg0MDZiMjkxNGFmNDVmZWVmMTg2ZTY0MDkwNmI1ND48NzE4NDA2YjI5MTRhZjQ1ZmVlZjE4NmU2NDA5MDZiNTQ+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDcgMCBSCi9Sb290IDYgMCBSCi9TaXplIDEwCj4+CnN0YXJ0eHJlZgozMDA4CiUlRU9GCg==";
+const $=id=>document.getElementById(id);
+const burger=document.querySelector('.burger'), menu=$('menu');
+const setMenu=o=>{menu.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)};
+burger.onclick=()=>setMenu(!menu.classList.contains('open'));
+menu.onclick=e=>{if(e.target.closest('a'))setMenu(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+const links=[...menu.querySelectorAll('a')];
+const spy=()=>{let cur;links.forEach(a=>{if(document.querySelector(a.hash).getBoundingClientRect().top<160)cur=a});
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=links.at(-1);
+ links.forEach(a=>a===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+addEventListener('scroll',spy,{passive:true});
+document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>$(b.dataset.open).showModal());
+document.querySelectorAll('dialog').forEach(d=>{d.querySelector('.close').onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()}});
+const sim=()=>{const lf=+$('lf').value,fare=+$('fare').value,cost=4.8*186*900,rev=186*lf/100*fare,m=(rev-cost)/rev*100;
+ $('lfv').textContent=lf+'%';$('farev').textContent='₹'+fare.toLocaleString('en-IN');
+ $('res').textContent=`${m>=0?'Profit':'Loss'} of ₹${(Math.abs(rev-cost)/1e5).toFixed(2)} lakh per sector (${m.toFixed(1)}% margin). Breakeven load factor ${(cost/(186*fare)*100).toFixed(1)}%.`};
+$('lf').oninput=$('fare').oninput=sim;sim();
+const hosted=!window.claude?.use;
+const bytes=()=>new Blob([Uint8Array.from(atob(PDF),c=>c.charCodeAt(0))],{type:'application/pdf'});
+let dl=null;if(!hosted)window.claude.use('downloads').then(d=>dl=d);
+$('resume').onclick=async()=>{const name='Ayush_Jaiswal_Resume.pdf',note=$('resumeNote');
+ if(hosted){const a=document.createElement('a');a.href=URL.createObjectURL(bytes());a.download=name;document.body.append(a);a.click();a.remove();return}
+ try{if(!dl)dl=await window.claude.use('downloads');if(!dl)throw 0;await dl.save({filename:name,data:bytes()});note.textContent=''}
+ catch(e){note.textContent=e&&e.code==='declined'?'':'Download is not available in this view. Email me for a copy.'}};
+const copy=async(t,note)=>{try{await navigator.clipboard.writeText(t);note.textContent='Copied.'}catch{note.textContent='Copy is blocked here. Select the email address and copy it.'}};
+$('copyMail').onclick=e=>copy(EMAIL,e.target);
+let draft='';
+$('copyMsg').onclick=()=>copy(`To: ${EMAIL}\n${draft}`,$('formNote'));
+$('form').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),note=$('formNote');
+ const subject='Portfolio enquiry from '+f.get('name');
+ const body=`${f.get('message')}\n\n${f.get('name')}\n${f.get('organization')}\n${f.get('email')}`;
+ if(hosted&&FORM_KEY){note.textContent='Sending…';f.append('access_key',FORM_KEY);f.append('subject',subject);
+  try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',body:f});if(!r.ok)throw 0;e.target.reset();$('fallback').hidden=true;note.textContent='Message sent. Thank you.';return}catch{}}
+ draft=`Subject: ${subject}\n\n${body}`;
+ $('openMail').href=`mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+ $('fallback').hidden=false;note.textContent='Your message is ready but not sent yet. Open your email app or copy it.'};
+})();
+</script>
+</body>
+</html>
